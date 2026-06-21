@@ -1,0 +1,92 @@
+.table-card{
+
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 25px;
+}
+
+.chat-box{
+    height: 400px;
+    overflow-y: auto;
+}
+
+.chat-item{
+    margin-bottom: 20px;
+    display: flex;
+}
+
+.admin-chat{
+    justify-content: flex-start;
+}
+
+.user-chat{
+    justify-content: flex-end;
+}
+
+.chat-bubble{
+
+    max-width: 300px;
+
+    padding: 12px 18px;
+
+    border-radius: 18px;
+}
+
+.admin-chat .chat-bubble{
+
+    background: #edf2ff;
+    color: #1c3fd4;
+}
+
+.user-chat .chat-bubble{
+
+    background: #0d1f7c;
+    color: white;
+}
+
+/* =========================
+   NOTIFICATION BADGE
+========================= */
+
+.notif-wrapper{
+    position: relative;
+    display: inline-block;
+}
+
+.notif-badge{
+    position: absolute;
+    top: -8px;
+    right: -8px;
+
+    min-width: 18px;
+    height: 18px;
+
+    border-radius: 50%;
+
+    background: red;
+    color: white;
+
+    font-size: 10px;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sidebar-logo{
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.sidebar-title{
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+}
